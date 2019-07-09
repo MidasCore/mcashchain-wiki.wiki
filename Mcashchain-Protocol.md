@@ -1,0 +1,1 @@
+* [Account](https://github.com/MidasCore/mcashchain-wiki/wiki/Account)
